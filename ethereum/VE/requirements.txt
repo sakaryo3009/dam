@@ -1,4 +1,4 @@
-web3
-eth-account
-requests
-python-dotenv
+web3==8.0.0
+eth-account==0.14.0
+requests==2.34.2
+python-dotenv==1.2.5

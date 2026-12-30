@@ -10,7 +10,7 @@ try:
 except ImportError:
     pass
 
-ORION_URL: str         = os.getenv("ORION_URL", "http://localhost:1026")
+ORION_URL: str         = os.getenv("ORION_URL", "http://127.0.0.1:1026")
 ETH_RPC_URL: str       = os.getenv("ETH_RPC_URL", "http://127.0.0.1:8545")
 CONTRACT_ADDRESS: str  = os.getenv("CONTRACT_ADDRESS", "0x5FbDB2315678afecb367f032d93F642f64180aa3")
 CHAIN_ID: int          = int(os.getenv("CHAIN_ID", "31337"))
