@@ -1,0 +1,13 @@
+{
+  "name": "ethereum-private-network",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "node": "hardhat node",
+    "deploy": "hardhat compile && node scripts/deploy.js"
+  },
+  "devDependencies": {
+    "ethers": "^6.16.0",
+    "hardhat": "^3.4.5"
+  }
+}
