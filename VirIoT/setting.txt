@@ -1,0 +1,53 @@
+minikube stop 
+minikube delete
+minikube start --memory=16000 --cpus=4
+
+ minikube image load fed4iot/master-controller:latest
+ minikube image load mongo:4.2.2
+minikube image load nginx.tar
+
+kubectl label nodes minikube viriot-zone-gw=true
+minikube image load vernemq.tar
+kubectl apply -f yaml/vernemq-affinity.yaml  
+kubectl apply -f yaml/viriot-http-proxy.yaml  
+kubectl apply -f yaml/mongo-statefulset-noauth-v1.yaml
+kubectl apply -f yaml/viriot-configmap-setup.yaml 
+kubectl apply -f yaml/master-controller.yaml
+kubectl get pods -o wide  
+kubectl get service f4i-master-controller-svc  
+
+cd CLI
+
+master_controller_port = 
+ 
+python3 f4i.py login -c http://192.168.49.2:${master_controller_port} -u admin -p passw0rd  
+python3 f4i.py register -c http://192.168.49.2:${master_controller_port} -u tenant1 -p password -r user  
+
+python3 create_multiple_tenants.py  40
+python3 viriot_fabric_benchmark.py benchmark_config_helloworld.yaml
+
+
+
+# 3. Flavorを追加
+master_controller_port=30211
+python3 f4i.py add-flavour -c "http://192.168.49.2:${master_controller_port}" \
+    -y "../yaml/flavours-orion.yaml" \
+    -f orion-f -s "" \
+    -d "silo with a FIWARE Orion broker"
+
+python3 f4i.py list-flavours -c http://192.168.49.2:${master_controller_port}
+
+python3 f4i.py add-thingvisor -c http://192.168.49.2:${master_controller_port} -n helloWorld -d "hello thingVisor" -y "../yaml/thingVisor-helloWorld.yaml"
+
+python3 f4i.py create-vsilo -c http://192.168.49.2:${master_controller_port} \
+    -t tenant1 -f orion-f -s silo2
+
+inspect tenant
+python3 f4i.py inspect-tenant -t tenant1 -c http://192.168.49.2:${master_controller_port}
+
+metadata kakuninn
+curl http://192.168.49.2:${master_controller_port}/v2/entities
+# helloworld/hello をsilo2に追加
+python3 f4i.py add-vthing -c http://192.168.49.2:${master_controller_port} \
+    -t tenant1 -s silo2 \
+    -v helloworld/hello

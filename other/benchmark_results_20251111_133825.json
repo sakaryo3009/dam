@@ -1,0 +1,992 @@
+{
+  "timestamp": "2025-11-11T13:37:40.746260",
+  "scenarios": [
+    {
+      "stats": {
+        "num_tenants": 2,
+        "description": "2\u30c6\u30ca\u30f3\u30c8\u4e26\u884c\u9001\u4fe1",
+        "total_time": 0.27205491065979004,
+        "success_count": 2,
+        "error_count": 0,
+        "success_rate": 100.0,
+        "throughput_entities_per_sec": 7.35145708323949,
+        "avg_latency_ms": 270.591139793396,
+        "avg_fetch_latency_ms": 102.8902530670166,
+        "avg_fabric_latency_ms": 167.70005226135254,
+        "std_dev_latency_ms": 0.634312629699707,
+        "min_latency_ms": 269.9568271636963,
+        "max_latency_ms": 271.2254524230957,
+        "p50_latency_ms": 271.2254524230957,
+        "p95_latency_ms": 271.2254524230957,
+        "p99_latency_ms": 271.2254524230957,
+        "mean_tenant_throughput": 3.6956328131955902,
+        "throughput_std_dev": 0.008663205195604373,
+        "throughput_cv": 0.0023441736864851987,
+        "jain_fairness_index": 0.9999945048799241,
+        "tenant_throughputs": {
+          "tenant2": 3.7042960183911946,
+          "tenant1": 3.686969607999986
+        }
+      },
+      "details": [
+        {
+          "tenant_id": "tenant2",
+          "worker_id": 2,
+          "success": true,
+          "fetch_time": 0.10329174995422363,
+          "fabric_time": 0.16666412353515625,
+          "total_time": 0.2699568271636963,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant1",
+          "worker_id": 1,
+          "success": true,
+          "fetch_time": 0.10248875617980957,
+          "fabric_time": 0.16873598098754883,
+          "total_time": 0.2712254524230957,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        }
+      ]
+    },
+    {
+      "stats": {
+        "num_tenants": 5,
+        "description": "5\u30c6\u30ca\u30f3\u30c8\u4e26\u884c\u9001\u4fe1",
+        "total_time": 0.24520015716552734,
+        "success_count": 5,
+        "error_count": 0,
+        "success_rate": 100.0,
+        "throughput_entities_per_sec": 20.391504058558365,
+        "avg_latency_ms": 205.50527572631836,
+        "avg_fetch_latency_ms": 7.1872711181640625,
+        "avg_fabric_latency_ms": 198.31690788269043,
+        "std_dev_latency_ms": 24.92433741894377,
+        "min_latency_ms": 167.42444038391113,
+        "max_latency_ms": 239.35437202453613,
+        "p50_latency_ms": 203.0339241027832,
+        "p95_latency_ms": 239.35437202453613,
+        "p99_latency_ms": 239.35437202453613,
+        "mean_tenant_throughput": 4.941026194493762,
+        "throughput_std_dev": 0.6221211958757376,
+        "throughput_cv": 0.1259093093999429,
+        "jain_fairness_index": 0.984394246227295,
+        "tenant_throughputs": {
+          "tenant2": 5.972843616541043,
+          "tenant3": 5.172272021565602,
+          "tenant5": 4.925285291209578,
+          "tenant1": 4.456824323103782,
+          "tenant4": 4.177905720048808
+        }
+      },
+      "details": [
+        {
+          "tenant_id": "tenant2",
+          "worker_id": 2,
+          "success": true,
+          "fetch_time": 0.009691715240478516,
+          "fabric_time": 0.1577317714691162,
+          "total_time": 0.16742444038391113,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant3",
+          "worker_id": 3,
+          "success": true,
+          "fetch_time": 0.005626201629638672,
+          "fabric_time": 0.18771123886108398,
+          "total_time": 0.19333863258361816,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant5",
+          "worker_id": 5,
+          "success": true,
+          "fetch_time": 0.006031513214111328,
+          "fabric_time": 0.19700098037719727,
+          "total_time": 0.2030339241027832,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant1",
+          "worker_id": 1,
+          "success": true,
+          "fetch_time": 0.007215261459350586,
+          "fabric_time": 0.21715879440307617,
+          "total_time": 0.22437500953674316,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant4",
+          "worker_id": 4,
+          "success": true,
+          "fetch_time": 0.007371664047241211,
+          "fabric_time": 0.23198175430297852,
+          "total_time": 0.23935437202453613,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        }
+      ]
+    },
+    {
+      "stats": {
+        "num_tenants": 10,
+        "description": "10\u30c6\u30ca\u30f3\u30c8\u4e26\u884c\u9001\u4fe1",
+        "total_time": 0.4908299446105957,
+        "success_count": 10,
+        "error_count": 0,
+        "success_rate": 100.0,
+        "throughput_entities_per_sec": 20.373655091344496,
+        "avg_latency_ms": 397.4062442779541,
+        "avg_fetch_latency_ms": 16.66281223297119,
+        "avg_fabric_latency_ms": 380.7424783706665,
+        "std_dev_latency_ms": 72.40252589762333,
+        "min_latency_ms": 235.87346076965332,
+        "max_latency_ms": 482.313871383667,
+        "p50_latency_ms": 436.77258491516113,
+        "p95_latency_ms": 482.313871383667,
+        "p99_latency_ms": 482.313871383667,
+        "mean_tenant_throughput": 2.627605044903777,
+        "throughput_std_dev": 0.6249263973798108,
+        "throughput_cv": 0.2378311758046939,
+        "jain_fairness_index": 0.9464644962836649,
+        "tenant_throughputs": {
+          "tenant2": 4.239561317059612,
+          "tenant6": 3.2209146150886685,
+          "tenant3": 2.6576723797623476,
+          "tenant7": 2.6253287682379525,
+          "tenant1": 2.5309292254071427,
+          "tenant4": 2.148024744025119,
+          "tenant8": 2.267218312866423,
+          "tenant9": 2.2895209876651035,
+          "tenant5": 2.0733386687204116,
+          "tenant10": 2.2235414302049974
+        }
+      },
+      "details": [
+        {
+          "tenant_id": "tenant2",
+          "worker_id": 2,
+          "success": true,
+          "fetch_time": 0.007003068923950195,
+          "fabric_time": 0.22886943817138672,
+          "total_time": 0.23587346076965332,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant6",
+          "worker_id": 6,
+          "success": true,
+          "fetch_time": 0.034285783767700195,
+          "fabric_time": 0.27618408203125,
+          "total_time": 0.3104708194732666,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant3",
+          "worker_id": 3,
+          "success": true,
+          "fetch_time": 0.008455276489257812,
+          "fabric_time": 0.3678128719329834,
+          "total_time": 0.3762691020965576,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant7",
+          "worker_id": 7,
+          "success": true,
+          "fetch_time": 0.01961660385131836,
+          "fabric_time": 0.36128735542297363,
+          "total_time": 0.3809046745300293,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant1",
+          "worker_id": 1,
+          "success": true,
+          "fetch_time": 0.007119178771972656,
+          "fabric_time": 0.38799166679382324,
+          "total_time": 0.3951117992401123,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant4",
+          "worker_id": 4,
+          "success": true,
+          "fetch_time": 0.02706146240234375,
+          "fabric_time": 0.43848180770874023,
+          "total_time": 0.4655439853668213,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant8",
+          "worker_id": 8,
+          "success": true,
+          "fetch_time": 0.019600629806518555,
+          "fabric_time": 0.42146754264831543,
+          "total_time": 0.4410691261291504,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant9",
+          "worker_id": 9,
+          "success": true,
+          "fetch_time": 0.018465757369995117,
+          "fabric_time": 0.4183053970336914,
+          "total_time": 0.43677258491516113,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant5",
+          "worker_id": 5,
+          "success": true,
+          "fetch_time": 0.008718729019165039,
+          "fabric_time": 0.47359442710876465,
+          "total_time": 0.482313871383667,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant10",
+          "worker_id": 10,
+          "success": true,
+          "fetch_time": 0.016301631927490234,
+          "fabric_time": 0.43343019485473633,
+          "total_time": 0.44973301887512207,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        }
+      ]
+    },
+    {
+      "stats": {
+        "num_tenants": 20,
+        "description": "20\u30c6\u30ca\u30f3\u30c8\u4e26\u884c\u9001\u4fe1",
+        "total_time": 1.1859097480773926,
+        "success_count": 20,
+        "error_count": 0,
+        "success_rate": 100.0,
+        "throughput_entities_per_sec": 16.86468977291415,
+        "avg_latency_ms": 886.5601897239685,
+        "avg_fetch_latency_ms": 31.258761882781982,
+        "avg_fabric_latency_ms": 855.3004503250122,
+        "std_dev_latency_ms": 134.42279364746867,
+        "min_latency_ms": 599.7128486633301,
+        "max_latency_ms": 1053.692102432251,
+        "p50_latency_ms": 956.4204216003418,
+        "p95_latency_ms": 1053.692102432251,
+        "p99_latency_ms": 1053.692102432251,
+        "mean_tenant_throughput": 1.1578713406407517,
+        "throughput_std_dev": 0.19957999006584826,
+        "throughput_cv": 0.1723680197105519,
+        "jain_fairness_index": 0.9711465237453571,
+        "tenant_throughputs": {
+          "tenant3": 1.6674646911915425,
+          "tenant4": 1.5045367786665405,
+          "tenant9": 1.424553390388324,
+          "tenant7": 1.2961384425216316,
+          "tenant2": 1.2450361714083353,
+          "tenant14": 1.3771629478738592,
+          "tenant5": 1.2018080255129306,
+          "tenant8": 1.2082536699413517,
+          "tenant1": 1.1656501085387825,
+          "tenant6": 0.9788932399881346,
+          "tenant12": 1.0455652947338139,
+          "tenant11": 1.0245097536323005,
+          "tenant10": 1.010744100986115,
+          "tenant15": 1.0529272217438566,
+          "tenant13": 1.0081058429607994,
+          "tenant19": 1.0378526469881566,
+          "tenant20": 1.0234070934978343,
+          "tenant18": 0.9840942109234517,
+          "tenant16": 0.9516793404346368,
+          "tenant17": 0.9490438408826328
+        }
+      },
+      "details": [
+        {
+          "tenant_id": "tenant3",
+          "worker_id": 3,
+          "success": true,
+          "fetch_time": 0.01390838623046875,
+          "fabric_time": 0.585803747177124,
+          "total_time": 0.5997128486633301,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant4",
+          "worker_id": 4,
+          "success": true,
+          "fetch_time": 0.00639033317565918,
+          "fabric_time": 0.6582648754119873,
+          "total_time": 0.664656400680542,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant9",
+          "worker_id": 9,
+          "success": true,
+          "fetch_time": 0.008854389190673828,
+          "fabric_time": 0.6931185722351074,
+          "total_time": 0.7019743919372559,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant7",
+          "worker_id": 7,
+          "success": true,
+          "fetch_time": 0.03277754783630371,
+          "fabric_time": 0.7387440204620361,
+          "total_time": 0.7715225219726562,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant2",
+          "worker_id": 2,
+          "success": true,
+          "fetch_time": 0.008686542510986328,
+          "fabric_time": 0.7945022583007812,
+          "total_time": 0.8031895160675049,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant14",
+          "worker_id": 14,
+          "success": true,
+          "fetch_time": 0.0462954044342041,
+          "fabric_time": 0.6798338890075684,
+          "total_time": 0.726130485534668,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant5",
+          "worker_id": 5,
+          "success": true,
+          "fetch_time": 0.04633665084838867,
+          "fabric_time": 0.7857418060302734,
+          "total_time": 0.8320796489715576,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant8",
+          "worker_id": 8,
+          "success": true,
+          "fetch_time": 0.02638387680053711,
+          "fabric_time": 0.8012559413909912,
+          "total_time": 0.8276407718658447,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant1",
+          "worker_id": 1,
+          "success": true,
+          "fetch_time": 0.009633302688598633,
+          "fabric_time": 0.8482558727264404,
+          "total_time": 0.8578903675079346,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant6",
+          "worker_id": 6,
+          "success": true,
+          "fetch_time": 0.029210805892944336,
+          "fabric_time": 0.9923501014709473,
+          "total_time": 1.021561861038208,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant12",
+          "worker_id": 12,
+          "success": true,
+          "fetch_time": 0.06479978561401367,
+          "fabric_time": 0.8916199207305908,
+          "total_time": 0.9564204216003418,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant11",
+          "worker_id": 11,
+          "success": true,
+          "fetch_time": 0.020717144012451172,
+          "fabric_time": 0.9553587436676025,
+          "total_time": 0.976076602935791,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant10",
+          "worker_id": 10,
+          "success": true,
+          "fetch_time": 0.014638900756835938,
+          "fabric_time": 0.9747304916381836,
+          "total_time": 0.9893701076507568,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant15",
+          "worker_id": 15,
+          "success": true,
+          "fetch_time": 0.035268545150756836,
+          "fabric_time": 0.9144635200500488,
+          "total_time": 0.9497332572937012,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant13",
+          "worker_id": 13,
+          "success": true,
+          "fetch_time": 0.05722832679748535,
+          "fabric_time": 0.934729814529419,
+          "total_time": 0.9919593334197998,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant19",
+          "worker_id": 19,
+          "success": true,
+          "fetch_time": 0.032146453857421875,
+          "fabric_time": 0.9313807487487793,
+          "total_time": 0.9635279178619385,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant20",
+          "worker_id": 20,
+          "success": true,
+          "fetch_time": 0.03360795974731445,
+          "fabric_time": 0.943518877029419,
+          "total_time": 0.977128267288208,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant18",
+          "worker_id": 18,
+          "success": true,
+          "fetch_time": 0.04037976264953613,
+          "fabric_time": 0.9757821559906006,
+          "total_time": 1.0161628723144531,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant16",
+          "worker_id": 16,
+          "success": true,
+          "fetch_time": 0.03661823272705078,
+          "fabric_time": 1.0141551494598389,
+          "total_time": 1.050774097442627,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant17",
+          "worker_id": 17,
+          "success": true,
+          "fetch_time": 0.06129288673400879,
+          "fabric_time": 0.9923985004425049,
+          "total_time": 1.053692102432251,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        }
+      ]
+    },
+    {
+      "stats": {
+        "num_tenants": 40,
+        "description": "40\u30c6\u30ca\u30f3\u30c8\u4e26\u884c\u9001\u4fe1",
+        "total_time": 1.9941589832305908,
+        "success_count": 40,
+        "error_count": 0,
+        "success_rate": 100.0,
+        "throughput_entities_per_sec": 20.058581254739746,
+        "avg_latency_ms": 1238.8794660568237,
+        "avg_fetch_latency_ms": 37.71374225616455,
+        "avg_fabric_latency_ms": 1201.1647999286652,
+        "std_dev_latency_ms": 251.4275829753288,
+        "min_latency_ms": 493.5717582702637,
+        "max_latency_ms": 1598.3874797821045,
+        "p50_latency_ms": 1291.088581085205,
+        "p95_latency_ms": 1595.0722694396973,
+        "p99_latency_ms": 1598.3874797821045,
+        "mean_tenant_throughput": 0.859106285266526,
+        "throughput_std_dev": 0.2708059417888068,
+        "throughput_cv": 0.31521820574830617,
+        "jain_fairness_index": 0.9096180598506567,
+        "tenant_throughputs": {
+          "tenant3": 2.0260478506803725,
+          "tenant4": 1.523541625196695,
+          "tenant2": 1.3779071849333453,
+          "tenant1": 1.23381587118178,
+          "tenant8": 1.1634468929426276,
+          "tenant13": 1.1374479351555227,
+          "tenant6": 0.956410105562328,
+          "tenant10": 0.9589917826259928,
+          "tenant9": 0.8840152375139263,
+          "tenant11": 0.8545029899325085,
+          "tenant12": 0.8026445162532345,
+          "tenant18": 0.82349277778105,
+          "tenant14": 0.7774539136147077,
+          "tenant5": 0.7325279253846715,
+          "tenant15": 0.766450118476852,
+          "tenant19": 0.8045795944706331,
+          "tenant16": 0.7745401939497173,
+          "tenant17": 0.7762993048053219,
+          "tenant7": 0.6870087768264526,
+          "tenant30": 0.8860330208219568,
+          "tenant24": 0.7881080595589132,
+          "tenant21": 0.7202000616778998,
+          "tenant26": 0.7870471265198207,
+          "tenant22": 0.7230117583460952,
+          "tenant29": 0.7479878996670322,
+          "tenant32": 0.8057462409878801,
+          "tenant25": 0.7011626855359485,
+          "tenant39": 0.8478361631907702,
+          "tenant28": 0.6972092209126994,
+          "tenant20": 0.6256305261702388,
+          "tenant23": 0.6476242297667224,
+          "tenant31": 0.7117232550850842,
+          "tenant36": 0.7483019024116625,
+          "tenant35": 0.7283778287717216,
+          "tenant27": 0.6269308414165279,
+          "tenant38": 0.7196262195356293,
+          "tenant34": 0.6823205089475277,
+          "tenant33": 0.6694998365478915,
+          "tenant40": 0.7577142966567061,
+          "tenant37": 0.6810351308445799
+        }
+      },
+      "details": [
+        {
+          "tenant_id": "tenant3",
+          "worker_id": 3,
+          "success": true,
+          "fetch_time": 0.003964424133300781,
+          "fabric_time": 0.4896063804626465,
+          "total_time": 0.49357175827026367,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant4",
+          "worker_id": 4,
+          "success": true,
+          "fetch_time": 0.012222766876220703,
+          "fabric_time": 0.644141435623169,
+          "total_time": 0.6563653945922852,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant2",
+          "worker_id": 2,
+          "success": true,
+          "fetch_time": 0.0077817440032958984,
+          "fabric_time": 0.7179551124572754,
+          "total_time": 0.7257382869720459,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant1",
+          "worker_id": 1,
+          "success": true,
+          "fetch_time": 0.01635003089904785,
+          "fabric_time": 0.7941431999206543,
+          "total_time": 0.8104937076568604,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant8",
+          "worker_id": 8,
+          "success": true,
+          "fetch_time": 0.012293100357055664,
+          "fabric_time": 0.8472213745117188,
+          "total_time": 0.8595149517059326,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant13",
+          "worker_id": 13,
+          "success": true,
+          "fetch_time": 0.02536773681640625,
+          "fabric_time": 0.8537924289703369,
+          "total_time": 0.8791611194610596,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant6",
+          "worker_id": 6,
+          "success": true,
+          "fetch_time": 0.02615070343017578,
+          "fabric_time": 1.0194246768951416,
+          "total_time": 1.045576572418213,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant10",
+          "worker_id": 10,
+          "success": true,
+          "fetch_time": 0.0341486930847168,
+          "fabric_time": 1.0086123943328857,
+          "total_time": 1.0427618026733398,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant9",
+          "worker_id": 9,
+          "success": true,
+          "fetch_time": 0.03209209442138672,
+          "fabric_time": 1.099109172821045,
+          "total_time": 1.131202220916748,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant11",
+          "worker_id": 11,
+          "success": true,
+          "fetch_time": 0.0474390983581543,
+          "fabric_time": 1.1228306293487549,
+          "total_time": 1.1702709197998047,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant12",
+          "worker_id": 12,
+          "success": true,
+          "fetch_time": 0.027895212173461914,
+          "fabric_time": 1.2179853916168213,
+          "total_time": 1.2458815574645996,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant18",
+          "worker_id": 18,
+          "success": true,
+          "fetch_time": 0.04423666000366211,
+          "fabric_time": 1.1701023578643799,
+          "total_time": 1.2143397331237793,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant14",
+          "worker_id": 14,
+          "success": true,
+          "fetch_time": 0.024573564529418945,
+          "fabric_time": 1.2616751194000244,
+          "total_time": 1.2862498760223389,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant5",
+          "worker_id": 5,
+          "success": true,
+          "fetch_time": 0.031770944595336914,
+          "fabric_time": 1.3333642482757568,
+          "total_time": 1.365135669708252,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant15",
+          "worker_id": 15,
+          "success": true,
+          "fetch_time": 0.04812932014465332,
+          "fabric_time": 1.2565860748291016,
+          "total_time": 1.3047163486480713,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant19",
+          "worker_id": 19,
+          "success": true,
+          "fetch_time": 0.046216487884521484,
+          "fabric_time": 1.196667194366455,
+          "total_time": 1.2428851127624512,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant16",
+          "worker_id": 16,
+          "success": true,
+          "fetch_time": 0.02424025535583496,
+          "fabric_time": 1.2668476104736328,
+          "total_time": 1.291088581085205,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant17",
+          "worker_id": 17,
+          "success": true,
+          "fetch_time": 0.034429073333740234,
+          "fabric_time": 1.2537333965301514,
+          "total_time": 1.2881629467010498,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant7",
+          "worker_id": 7,
+          "success": true,
+          "fetch_time": 0.023194074630737305,
+          "fabric_time": 1.4323899745941162,
+          "total_time": 1.4555854797363281,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant30",
+          "worker_id": 30,
+          "success": true,
+          "fetch_time": 0.039894819259643555,
+          "fabric_time": 1.0887305736541748,
+          "total_time": 1.1286261081695557,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant24",
+          "worker_id": 24,
+          "success": true,
+          "fetch_time": 0.031210899353027344,
+          "fabric_time": 1.237649917602539,
+          "total_time": 1.2688615322113037,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant21",
+          "worker_id": 21,
+          "success": true,
+          "fetch_time": 0.0632011890411377,
+          "fabric_time": 1.325300931930542,
+          "total_time": 1.388503074645996,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant26",
+          "worker_id": 26,
+          "success": true,
+          "fetch_time": 0.016566753387451172,
+          "fabric_time": 1.2540042400360107,
+          "total_time": 1.2705719470977783,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant22",
+          "worker_id": 22,
+          "success": true,
+          "fetch_time": 0.03363752365112305,
+          "fabric_time": 1.3494648933410645,
+          "total_time": 1.383103370666504,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant29",
+          "worker_id": 29,
+          "success": true,
+          "fetch_time": 0.07147693634033203,
+          "fabric_time": 1.26544189453125,
+          "total_time": 1.3369200229644775,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant32",
+          "worker_id": 32,
+          "success": true,
+          "fetch_time": 0.03918290138244629,
+          "fabric_time": 1.201901912689209,
+          "total_time": 1.2410855293273926,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant25",
+          "worker_id": 25,
+          "success": true,
+          "fetch_time": 0.020008087158203125,
+          "fabric_time": 1.406193733215332,
+          "total_time": 1.4262025356292725,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant39",
+          "worker_id": 39,
+          "success": true,
+          "fetch_time": 0.10667634010314941,
+          "fabric_time": 1.072796106338501,
+          "total_time": 1.1794731616973877,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant28",
+          "worker_id": 28,
+          "success": true,
+          "fetch_time": 0.06589937210083008,
+          "fabric_time": 1.368389368057251,
+          "total_time": 1.4342896938323975,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant20",
+          "worker_id": 20,
+          "success": true,
+          "fetch_time": 0.04286646842956543,
+          "fabric_time": 1.5555198192596436,
+          "total_time": 1.5983874797821045,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant23",
+          "worker_id": 23,
+          "success": true,
+          "fetch_time": 0.0358128547668457,
+          "fabric_time": 1.5082910060882568,
+          "total_time": 1.5441052913665771,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant31",
+          "worker_id": 31,
+          "success": true,
+          "fetch_time": 0.0730898380279541,
+          "fabric_time": 1.3319497108459473,
+          "total_time": 1.4050405025482178,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant36",
+          "worker_id": 36,
+          "success": true,
+          "fetch_time": 0.04734611511230469,
+          "fabric_time": 1.2890117168426514,
+          "total_time": 1.3363590240478516,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant35",
+          "worker_id": 35,
+          "success": true,
+          "fetch_time": 0.0318148136138916,
+          "fabric_time": 1.3410983085632324,
+          "total_time": 1.3729138374328613,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant27",
+          "worker_id": 27,
+          "success": true,
+          "fetch_time": 0.032853126525878906,
+          "fabric_time": 1.562218189239502,
+          "total_time": 1.5950722694396973,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant38",
+          "worker_id": 38,
+          "success": true,
+          "fetch_time": 0.06394672393798828,
+          "fabric_time": 1.3256628513336182,
+          "total_time": 1.3896102905273438,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant34",
+          "worker_id": 34,
+          "success": true,
+          "fetch_time": 0.052934885025024414,
+          "fabric_time": 1.4126513004302979,
+          "total_time": 1.4655869007110596,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant33",
+          "worker_id": 33,
+          "success": true,
+          "fetch_time": 0.03351235389709473,
+          "fabric_time": 1.4601390361785889,
+          "total_time": 1.49365234375,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant40",
+          "worker_id": 40,
+          "success": true,
+          "fetch_time": 0.04162001609802246,
+          "fabric_time": 1.2781376838684082,
+          "total_time": 1.319758653640747,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        },
+        {
+          "tenant_id": "tenant37",
+          "worker_id": 37,
+          "success": true,
+          "fetch_time": 0.04250168800354004,
+          "fabric_time": 1.4258506298065186,
+          "total_time": 1.468353033065796,
+          "entity_id": "urn:ngsi-ld:HelloSensor1",
+          "message": "Success: urn:ngsi-ld:HelloSensor1"
+        }
+      ]
+    }
+  ]
+}

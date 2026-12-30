@@ -1,0 +1,71 @@
+'use strict';
+
+const { Contract } = require('fabric-contract-api');
+const crypto = require('crypto');
+
+class VirIoTPointerContract extends Contract {
+
+    async CreatePointer(ctx, entityId, siloId, entityType, siloURL, timestamp) {
+        // 決定論的なID生成
+        const hash = crypto.createHash('sha256')
+            .update(entityId + siloId + timestamp)
+            .digest('hex')
+            .substring(0, 16);
+        
+        const pointerId = `ptr_${entityId.replace(/:/g, '_').replace(/\//g, '_')}_${hash}`;
+        
+        const pointer = {
+            pointerId: pointerId,
+            entityId: entityId,
+            siloId: siloId,
+            entityType: entityType,
+            siloURL: siloURL,          // ✅ URL含める
+            timestamp: timestamp,
+            docType: 'pointer'
+        };
+        
+        await ctx.stub.putState(pointerId, Buffer.from(JSON.stringify(pointer)));
+        console.log(`✅ ポインタ作成: ${entityId} @ ${siloURL}`);
+        return JSON.stringify(pointer);
+    }
+
+    async GetPointersBySilo(ctx, siloId) {
+        const startKey = `ptr_`;
+        const endKey = `ptr_\uffff`;
+        
+        const iterator = await ctx.stub.getStateByRange(startKey, endKey);
+        const results = [];
+        
+        let result = await iterator.next();
+        while (!result.done) {
+            const pointer = JSON.parse(result.value.value.toString('utf8'));
+            if (pointer.siloId === siloId) {
+                results.push(pointer);
+            }
+            result = await iterator.next();
+        }
+        
+        await iterator.close();
+        return JSON.stringify(results);
+    }
+
+    async GetAllPointers(ctx) {
+        const startKey = `ptr_`;
+        const endKey = `ptr_\uffff`;
+        
+        const iterator = await ctx.stub.getStateByRange(startKey, endKey);
+        const results = [];
+        
+        let result = await iterator.next();
+        while (!result.done) {
+            const pointer = JSON.parse(result.value.value.toString('utf8'));
+            results.push(pointer);
+            result = await iterator.next();
+        }
+        
+        await iterator.close();
+        return JSON.stringify(results);
+    }
+}
+
+module.exports = VirIoTPointerContract;

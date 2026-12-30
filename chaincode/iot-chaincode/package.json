@@ -1,0 +1,19 @@
+{
+    "name": "iot-chaincode",
+    "version": "1.0.0",
+    "description": "VirIoT-Orion Data Pointer Chaincode for Hyperledger Fabric",
+    "main": "iot-chaincode.js",
+    "engines": {
+        "node": ">=12",
+        "npm": ">=6"
+    },
+    "scripts": {
+        "start": "fabric-chaincode-node start"
+    },
+    "dependencies": {
+        "fabric-contract-api": "^2.2.0",
+        "fabric-shim": "^2.2.0"
+    },
+    "author": "VirIoT-Orion Integration Team",
+    "license": "Apache-2.0"
+}

@@ -1,0 +1,45 @@
+apiVersion: apps/v1
+kind: StatefulSet
+metadata:
+  name: mongodb-mc-noauth
+spec:
+  serviceName: db-svc-mc-noauth
+  replicas: 1
+  selector:
+    matchLabels:
+      app: database-noauth
+  template:
+    metadata:
+      labels:
+        app: database-noauth
+    spec:
+      containers:
+      - name: mongodb
+        image: mongo:4.2.2
+        ports:
+        - containerPort: 27017
+        volumeMounts:
+        - name: mongodb-data
+          mountPath: /data/db
+  volumeClaimTemplates:
+  - metadata:
+      name: mongodb-data
+    spec:
+      accessModes: [ "ReadWriteOnce" ]
+      resources:
+        requests:
+          storage: 30Gi
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: db-svc-mc-noauth
+  labels:
+    app: database-noauth
+spec:
+  type: NodePort
+  ports:
+  - port: 27017
+    targetPort: 27017
+  selector:
+    app: database-noauth

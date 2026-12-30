@@ -1,0 +1,13 @@
+{
+    "name": "viriot-pointer",
+    "version": "3.0.0",
+    "description": "VirIoT Pointer Chaincode v3.0 - siloId only (siloUrl managed by Redis)",
+    "main": "index.js",
+    "scripts": {
+        "start": "fabric-chaincode-node start"
+    },
+    "dependencies": {
+        "fabric-contract-api": "^2.5.0",
+        "fabric-shim": "^2.5.0"
+    }
+}

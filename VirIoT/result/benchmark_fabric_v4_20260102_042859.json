@@ -1,0 +1,76 @@
+{
+  "version": "v4_ordering_validation_integrated",
+  "timestamp": "20260102_042859",
+  "orion_url": "http://192.168.49.2:30188",
+  "silo_id": "tenant1_silo2",
+  "results": [
+    {
+      "target_count": 10,
+      "orion_count": 10,
+      "sent_count": 10,
+      "fabric_count": 3230,
+      "blocks_created": 1,
+      "timings": {
+        "viriot_fetch": 0.004,
+        "pointer_creation": 0.0,
+        "endorsement": 0.262,
+        "ordering_validation": 0.081,
+        "total": 2.853
+      },
+      "client_throughput": 37.59398496240601,
+      "fabric_throughput": 3.5050823694356814,
+      "ordering_validation_throughput": 123.45679012345678
+    },
+    {
+      "target_count": 100,
+      "orion_count": 100,
+      "sent_count": 100,
+      "fabric_count": 3330,
+      "blocks_created": 10,
+      "timings": {
+        "viriot_fetch": 0.009,
+        "pointer_creation": 0.0,
+        "endorsement": 2.345,
+        "ordering_validation": 0.077,
+        "total": 5.363
+      },
+      "client_throughput": 42.48088360237893,
+      "fabric_throughput": 18.646280067126607,
+      "ordering_validation_throughput": 1298.7012987012988
+    },
+    {
+      "target_count": 1000,
+      "orion_count": 1000,
+      "sent_count": 1000,
+      "fabric_count": 4330,
+      "blocks_created": 100,
+      "timings": {
+        "viriot_fetch": 0.062,
+        "pointer_creation": 0.003,
+        "endorsement": 23.328,
+        "ordering_validation": 0.08,
+        "total": 27.033
+      },
+      "client_throughput": 42.747830547599705,
+      "fabric_throughput": 36.991824806717716,
+      "ordering_validation_throughput": 12500.0
+    },
+    {
+      "target_count": 10000,
+      "orion_count": 10000,
+      "sent_count": 10000,
+      "fabric_count": 12330,
+      "blocks_created": 1000,
+      "timings": {
+        "viriot_fetch": 0.846,
+        "pointer_creation": 0.042,
+        "endorsement": 247.136,
+        "ordering_validation": 0.08,
+        "total": 252.006
+      },
+      "client_throughput": 40.31867883753185,
+      "fabric_throughput": 39.68159488266152,
+      "ordering_validation_throughput": 125000.0
+    }
+  ]
+}
