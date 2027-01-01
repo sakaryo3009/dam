@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: f4i-tv-dam
+spec:
+  selector:
+    matchLabels:
+      app: f4i-tv-dam
+  replicas: 1
+  template:
+    metadata:
+      labels:
+        app: f4i-tv-dam
+    spec:
+      containers:
+      - name: f4i-tv-dam
+        # Master Controller は Docker Hub にリポジトリ名があるかを確認するため、
+        # 既存の名前にローカル専用のタグを付けている（pull はしない）
+        image: fed4iot/helloworld-tv:dam-1.0
+        imagePullPolicy: Never
