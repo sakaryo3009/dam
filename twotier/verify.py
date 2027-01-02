@@ -8,12 +8,13 @@ records = {c.record_key(r): r for r in c.query_records()}
 damanchor = c.contract(c.web3(), state["address"])
 
 anchored = {}  # key -> 指紋が一致したか
-for a in state["anchors"]:
+for a in c.anchors_of(state, c.PREF):
     on_chain = damanchor.functions.getAnchor(a["id"]).call()
-    ok = (all(k in records for k in a["keys"]) and on_chain[2] == len(a["keys"])
+    ok = (on_chain[0] == c.PREF and all(k in records for k in a["keys"]) and on_chain[2] == len(a["keys"])
           and c.merkle_root(c.leaf(records[k]) for k in a["keys"]) == on_chain[1])
     anchored.update({k: ok for k in a["keys"]})
 
+print(f"== 県 {c.PREF}（チャネル {c.CHANNEL}）")
 summary = Counter()
 for key, r in sorted(records.items()):
     problems = []

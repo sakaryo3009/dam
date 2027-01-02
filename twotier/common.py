@@ -1,4 +1,4 @@
-"""設定、Fabric（peer コマンド）、Ethereum、Merkle 木の共通処理。1県分の実験用。"""
+"""設定、Fabric（peer コマンド）、Ethereum、Merkle 木の共通処理。県は環境変数 PREF で切り替える。"""
 import hashlib
 import json
 import os
@@ -105,6 +105,11 @@ def load_state():
 def save_state(state):
     STATE.mkdir(parents=True, exist_ok=True)
     (STATE / "anchor.json").write_text(json.dumps(state, indent=1))
+
+
+def anchors_of(state, pref):
+    """その県の公開記録。prefecture が無いものは最初の実験（13）の分"""
+    return [a for a in state["anchors"] if a.get("prefecture", "13") == pref]
 
 
 def contract(w3, address):
